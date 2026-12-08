@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Wilson Precious</title>
+</head>
+
+<body>
+
+    <h1>About Me</h1>
+
+    <img src="images/picture.jpg" alt="A picture of Wilson Precious" width="200">
+
+    <h2>Who Am I?</h2>
+
+    <p>
+        My name is Wilson Precious. I am a Biochemistry
+        student at ESUT and a Software Development trainee.
+    </p>
+
+    <h2>My Interests</h2>
+
+    <p>
+        I am interested in technology, learning new skills
+        and building websites.
+    </p>
+
+    <a href="index.html">Back to Home</a>
+
+</body>
+</html>
+
